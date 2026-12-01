@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">B22ProyectoEnGrupo</string>
+    <string name="textview">¡¡¡Hola Firebase!!!</string>
+    <string name="button">Iniciar sesión</string>
+</resources>

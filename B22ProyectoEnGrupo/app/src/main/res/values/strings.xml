@@ -1,9 +1,0 @@
-<resources>
-    <string name="app_name">B22ProyectoEnGrupo</string>
-    <string name="textview">¡¡¡Hola Firebase!!!</string>
-    <string name="login">Escribe tu email</string>
-    <string name="password">Escribe tu contraseña</string>
-    <string name="button">Iniciar sesión</string>
-    <string name="button2">Registrarse</string>
-    <string name="logo_desc">Logo de la aplicación</string>
-</resources>

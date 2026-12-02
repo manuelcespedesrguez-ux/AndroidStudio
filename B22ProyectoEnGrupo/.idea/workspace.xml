@@ -17,7 +17,6 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="943209fa-a817-4952-92a3-d458faf5ccf9" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/app/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/app/.gitignore" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../b09ImageView/.idea/gradle.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../b09ImageView/.idea/gradle.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../b14CalendarPicker/.idea/gradle.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../b14CalendarPicker/.idea/gradle.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../b14CalendarPicker/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../b14CalendarPicker/.idea/misc.xml" afterDir="false" />
@@ -74,6 +73,9 @@
   <component name="ProjectId" id="3Ms3WeSPR9LgbV9wj1XyRR13sTP" />
   <component name="ProjectLevelVcsManager">
     <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectReloadState">
+    <option name="STATE" value="1" />
   </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />

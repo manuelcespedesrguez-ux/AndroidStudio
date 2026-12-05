@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "192001124867",
+    "project_id": "b22proyectoengrupo-a0317",
+    "storage_bucket": "b22proyectoengrupo-a0317.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:192001124867:android:e4f84402eb47ea5de93c36",
+        "android_client_info": {
+          "package_name": "com.example.b22proyectoengrupo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyACAy8hb2wCAfe6-VCfVzw_QAafffukW-U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

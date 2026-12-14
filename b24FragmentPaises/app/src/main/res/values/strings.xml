@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">B24FragmentPaises</string>
+    <string name="titulo_detalle">Detalle del País</string>
+    <string name="lbl_capital">Capital:</string>
+    <string name="lbl_poblacion">Población:</string>
+    <string name="lbl_superficie">Superficie:</string>
+    <string name="selecciona_pais">Selecciona un país de la lista</string>
+</resources>

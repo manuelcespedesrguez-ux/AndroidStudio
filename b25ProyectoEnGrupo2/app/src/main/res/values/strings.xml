@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">b25ProyectoEnGrupo2</string>
+    <string name="textview1">Usuario</string>
+    <string name="textview2">Título del documento</string>
+    <string name="edittext1">Descripción o valor</string>
+    <string name="button1">Guardar documento en colección</string>
+    <string name="button2">Actualizar lista de documentos</string>
+    <string name="edittext2">ID del documento a borrar</string>
+    <string name="button3">Borrar documento por ID</string>
+    <string name="textview3">Cargando documentos</string>
+    <string name="button4">Cerrar sesión</string>
+    <string name="textview4">Acceso - Cloud Firestore</string>
+    <string name="edittext3">Correo electrónico</string>
+    <string name="edittext4">Contraseña (mín. 6 caracteres</string>
+    <string name="button5">Iniciar sesión</string>
+    <string name="button6">Registrarse</string>
+</resources>
